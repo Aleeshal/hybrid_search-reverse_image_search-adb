@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pymongo
+sentence-transformers
+nltk
+numpy
+pandas
+scikit-learn
+requests
+beautifulsoup4
+python-multipart
+torch
+transformers
+pillow
